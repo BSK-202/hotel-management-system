@@ -1,59 +1,42 @@
-# HotelInventoryApp
+# Hotel Inventory App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.30.
+An Angular learning project for displaying and exploring hotel room inventory.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Room availability summary (total, available and booked rooms).
+- Room listing with type, amenities, price, check-in/out and rating.
+- Room selection and toggling the inventory view.
+- Parent-child component communication using Angular inputs and outputs.
 
-```bash
-ng serve
-```
+The current version uses local sample data; it does not implement a reservation backend.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Tech stack
 
-## Code scaffolding
+Angular 21 · TypeScript · Bootstrap · RxJS · Vitest
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Getting started
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Install a Node.js version compatible with Angular 21, then run:
 
 ```bash
-ng generate --help
+git clone https://github.com/BSK-202/hotel-management-system.git
+cd hotel-management-system
+npm ci
+npm start
 ```
 
-## Building
+Open [http://localhost:4200](http://localhost:4200).
 
-To build the project run:
+## Development
 
 ```bash
-ng build
+npm run build
+npm test
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The source resides in `src/app`, with room models and components under `src/app/components/rooms`.
 
-## Running unit tests
+## Status
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Frontend prototype for practicing Angular component design, data binding and event handling.
