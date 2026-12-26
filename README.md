@@ -28,6 +28,16 @@ npm start
 
 Open [http://localhost:4200](http://localhost:4200).
 
+## Component design
+
+| Component | Responsibility |
+| :--- | :--- |
+| `Rooms` | Holds the inventory summary, room sample data and selected room |
+| `RoomsList` | Receives rooms through an input and emits the selected room |
+| `rooms.interface.ts` | Defines the room data models |
+
+This illustrates Angular interpolation, property binding, event binding, and parent-child communication.
+
 ## Development
 
 ```bash
